@@ -1,0 +1,6 @@
+{
+  "name": "Shloka Vaani",
+  "description": "Listen. Understand. Learn. Experience the Wisdom. Your interactive Sanskrit teacher and scripture-reading platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
